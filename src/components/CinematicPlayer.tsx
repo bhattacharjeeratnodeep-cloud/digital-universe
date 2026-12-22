@@ -1,6 +1,8 @@
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useRef, useState } from 'react';
 
-export const OPENING_VIDEO_SRC = '/birthday_entry-compress-video-to-size.mp4';
+import { assetUrl } from '../utils/assets';
+
+export const OPENING_VIDEO_SRC = assetUrl('/birthday_entry-compress-video-to-size.mp4');
 
 export type ExperienceState = 'INVITATION' | 'GRATITUDE' | 'CINEMATIC' | 'CASTLE_HOME';
 

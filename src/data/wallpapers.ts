@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assets';
+
 export type WallpaperCategory =
   | 'Nature & Landscapes'
   | 'Anime & Fantasy'
@@ -29,7 +31,7 @@ export interface WallpaperItem {
   aspectRatio?: number;
 }
 
-export const WALLPAPER_ITEMS: readonly WallpaperItem[] = [
+const wallpaperItems: readonly WallpaperItem[] = [
   // Nature & Landscapes - Desktop (PC) Batch
   {
     id: 'nat-pc-11',
@@ -1906,3 +1908,8 @@ export const WALLPAPER_ITEMS: readonly WallpaperItem[] = [
   },
 
 ];
+
+export const WALLPAPER_ITEMS: readonly WallpaperItem[] = wallpaperItems.map((item) => ({
+  ...item,
+  imagePath: assetUrl(item.imagePath),
+}));

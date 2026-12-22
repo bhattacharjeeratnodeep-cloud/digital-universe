@@ -1,4 +1,5 @@
 import { useState, useMemo, useEffect, useCallback } from 'react';
+import { assetUrl } from '../utils/assets';
 
 export type WallpaperCategory =
   | 'Nature & Landscapes'
@@ -29,7 +30,7 @@ export interface WallpaperItem {
   downloadFilename: string;
 }
 
-export const WALLPAPER_ITEMS: readonly WallpaperItem[] = [
+const wallpaperItems: readonly WallpaperItem[] = [
   // Nature & Landscapes (3)
   {
     id: 'wp-1',
@@ -233,6 +234,11 @@ export const WALLPAPER_ITEMS: readonly WallpaperItem[] = [
     downloadFilename: 'ai-interface.jpg',
   },
 ];
+
+export const WALLPAPER_ITEMS: readonly WallpaperItem[] = wallpaperItems.map((item) => ({
+  ...item,
+  imagePath: assetUrl(item.imagePath),
+}));
 
 // Mobile vs desktop breakpoints
 const MOBILE_BREAKPOINT = 640; // matches index.css max-width: 640px

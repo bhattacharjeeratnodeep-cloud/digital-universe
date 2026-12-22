@@ -58,9 +58,9 @@ Visitor feedback is stored only in browser localStorage and is not transmitted. 
 
 ## Deployment
 
-Deploy the contents of `dist/` to a static host. Configure the host to serve `index.html` for unknown SPA routes. No environment variables or backend services are currently required.
+The `main` branch deploys automatically to GitHub Pages through `.github/workflows/deploy.yml`. The site is published at `https://bhattacharjeeratnodeep-cloud.github.io/digital-universe/` after the first successful workflow run. In repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions** if it is not configured automatically.
 
-Do not publish or deploy until the project owner approves the target.
+The production build uses the repository subpath for GitHub Pages assets; local development continues to use the root path. No environment variables or backend services are required.
 
 ## Assets and licences
 

@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assets';
+
 export interface BgmTrack {
   id: string;
   order: number;
@@ -18,7 +20,7 @@ export const BGM_PLAYLIST: readonly BgmTrack[] = [
     order: 1,
     title: 'Game of Thrones Theme',
     subtitle: 'Track 1',
-    src: '/assets/uploaded_media_0_1796477853622.mp3',
+    src: assetUrl('/assets/uploaded_media_0_1796477853622.mp3'),
     durationSeconds: 179.62,
   },
   {
@@ -26,7 +28,7 @@ export const BGM_PLAYLIST: readonly BgmTrack[] = [
     order: 2,
     title: 'Love Story',
     subtitle: 'Track 2',
-    src: '/assets/uploaded_media_1_1796477853622.mp3',
+    src: assetUrl('/assets/uploaded_media_1_1796477853622.mp3'),
     durationSeconds: 250.85,
   },
   {
@@ -34,7 +36,7 @@ export const BGM_PLAYLIST: readonly BgmTrack[] = [
     order: 3,
     title: 'Golden Brown',
     subtitle: 'Track 3',
-    src: '/assets/uploaded_media_2_1796477853622.mp3',
+    src: assetUrl('/assets/uploaded_media_2_1796477853622.mp3'),
     durationSeconds: 189.39,
   },
   {
@@ -42,7 +44,7 @@ export const BGM_PLAYLIST: readonly BgmTrack[] = [
     order: 4,
     title: 'Davy Jones Theme',
     subtitle: 'Track 4',
-    src: '/assets/uploaded_media_3_1796477853622.mp3',
+    src: assetUrl('/assets/uploaded_media_3_1796477853622.mp3'),
     durationSeconds: 198.69,
   },
 ];

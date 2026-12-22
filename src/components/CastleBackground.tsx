@@ -1,6 +1,8 @@
 import { useEffect, useRef } from 'react';
 
-export const CASTLE_IMAGE_SRC = '/assets/media_1796477307229_2789a6f3.jpg';
+import { assetUrl } from '../utils/assets';
+
+export const CASTLE_IMAGE_SRC = assetUrl('/assets/media_1796477307229_2789a6f3.jpg');
 
 interface CastleBackgroundProps {
   dimmed?: boolean;

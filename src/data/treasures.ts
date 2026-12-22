@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assets';
+
 export type TreasureCategory =
   | 'All'
   | 'Appreciation Cards'
@@ -124,7 +126,7 @@ export const DIGITAL_TREASURES: readonly TreasureItem[] = [
       'The official golden-hour castle overlook from Ratno’s Universe. Yours to keep as a desktop or tablet backdrop.',
     accent: '#f7d58e',
     gradient: 'linear-gradient(145deg, #2e2012 0%, #7d5324 52%, #181420 100%)',
-    downloadUrl: '/assets/media_1796477307229_2789a6f3.jpg',
+    downloadUrl: assetUrl('/assets/media_1796477307229_2789a6f3.jpg'),
     downloadFilename: 'ratnos-universe-castle.jpg',
   },
   {
