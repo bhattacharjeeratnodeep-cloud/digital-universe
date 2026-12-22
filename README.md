@@ -58,7 +58,7 @@ Visitor feedback is stored only in browser localStorage and is not transmitted. 
 
 ## Deployment
 
-The `main` branch deploys automatically to GitHub Pages through `.github/workflows/deploy.yml`. The site is published at `https://bhattacharjeeratnodeep-cloud.github.io/digital-universe/` after the first successful workflow run. In repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions** if it is not configured automatically.
+The `main` branch deploys automatically to GitHub Pages through `.github/workflows/deploy.yml`. In repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**, then run the workflow once. The site will be published at `https://bhattacharjeeratnodeep-cloud.github.io/digital-universe/` after its first successful run.
 
 The production build uses the repository subpath for GitHub Pages assets; local development continues to use the root path. No environment variables or backend services are required.
 
